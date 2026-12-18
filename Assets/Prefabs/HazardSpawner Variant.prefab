@@ -52,6 +52,14 @@ PrefabInstance:
       propertyPath: m_Name
       value: HazardSpawner Variant
       objectReference: {fileID: 0}
+    - target: {fileID: 783655903205856922, guid: 8d7deffe294d5a941bb66542a63c9c01, type: 3}
+      propertyPath: m_TagString
+      value: Hazard
+      objectReference: {fileID: 0}
+    - target: {fileID: 2708113131839105941, guid: 8d7deffe294d5a941bb66542a63c9c01, type: 3}
+      propertyPath: SpawnedObject
+      value: 
+      objectReference: {fileID: 1849279779400285333, guid: fb946d28a97bb974a85272d12a1a51be, type: 3}
     m_RemovedComponents: []
     m_RemovedGameObjects: []
     m_AddedGameObjects: []

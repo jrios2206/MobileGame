@@ -215,4 +215,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 0e101e28fca1dda4084fe5ea0a9e9d4a, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::WaspMovement
+  speed: 2
   range: 2
+  waveSpeed: 2
